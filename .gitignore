@@ -1,0 +1,12 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.swp
+.vscode/
+*Zone.Identifier
+# runtime / secrets
+*.log
+config.local.sh
+.env
